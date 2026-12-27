@@ -1,0 +1,8 @@
+/* Slider value pills and the right-click value editor popup */
+/* slider value pills and right-click editor */
+.rng{display:flex;align-items:center;gap:10px}
+.rng input{flex:1}
+.val{flex:none;min-width:58px;text-align:center;font:500 12.5px/1 Geist,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--field);border:1.5px solid var(--fline);border-radius:999px;padding:6px 9px;cursor:context-menu;user-select:none;transition:transform .25s var(--ease),border-color .2s,background .3s,color .3s}
+.val:hover{border-color:var(--ink);transform:translateY(-1px)}
+.val.bump{animation:bump .35s var(--ease)}
+.val.editing{background:var(--ink);color:var(--btnInk);border-color:var(--ink)}

@@ -1,0 +1,8 @@
+/* Design tokens (light and dark UI colours), base element styles */
+:root{color-scheme:light;--bg:#e7e7ea;--bg2:#efeff1;--card:#f6f6f7;--ink:#0b0b0d;--mute:#7a7a82;--line:#dedee3;--pill:#ffffff;--field:#ffffff;--fline:#e2e2e7;--btn:#0b0b0d;--btnInk:#ffffff;--shadow:0 1px 2px #0000000d,0 8px 24px #0000000f;--c1:#e0285a;--c2:#f2c14e;--c3:#5b4be0;--beat:0;--r:26px;--ease:cubic-bezier(.2,.8,.2,1)}
+:root[data-ui=dark]{color-scheme:dark;--bg:#050506;--bg2:#0b0b0d;--card:#111113;--ink:#f3f3f5;--mute:#8a8a93;--line:#1f1f23;--pill:#16161a;--field:#0c0c0e;--fline:#26262b;--btn:#f3f3f5;--btnInk:#0b0b0d;--shadow:0 1px 2px #0008,0 10px 30px #0009}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 Geist,Inter,system-ui,sans-serif;overflow-x:clip;transition:background .5s var(--ease),color .5s var(--ease)}
+button,input,select{font:inherit;color:inherit}
+svg{display:block}

@@ -1,0 +1,9 @@
+{
+  "name": "waveform-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scrolling rekordbox-style waveform videos for Reels, TikTok and YouTube, in the browser",
+  "scripts": {
+    "build": "node scripts/build-single.mjs"
+  }
+}
